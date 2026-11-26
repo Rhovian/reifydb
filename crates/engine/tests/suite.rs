@@ -306,3 +306,5 @@ mod window_batch_query_paths;
 mod windowed_view_group_namespace;
 #[path = "write_policy_old_row.rs"]
 mod write_policy_old_row;
+#[path = "hunt_probe.rs"]
+mod hunt_probe;
